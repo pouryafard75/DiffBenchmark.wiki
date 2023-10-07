@@ -14,9 +14,7 @@ We support two different HRD generators.
 
 [**HRDGen2**](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/oracle/generators/diff/HRDGen2.java) which is compatible with all tools (3.0 and 2.1 compatible) but only contains mappings at statement-level + program element level
 
-After setting up your configuration to generate the tools output, you can [MakeToolsOutput.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/oracle/MakeToolsOutput.java) to generate the HRD format.
-
-Please check how to set your **Configuration** properly here: 
+You can run [MakeToolsOutput.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/oracle/MakeToolsOutput.java) to generate the HRD format based on the passed configuration.
 
 ## Metric Calculation
 
@@ -34,6 +32,8 @@ We also introduced some pre-defined configurations to run the benchmark.
 - **_defects4j_** : Corresponds to the Defects4J dataset with 3.0 compatible tools.
 
 - **_defects4jTwoPointOne_** : Corresponds to the Defects4J dataset with all the tools.
+
+If you haven't updated the Configuration paths, please check [here](https://github.com/pouryafard75/DiffBenchmark/wiki/Configuration-to-Run-the-Benchmark).
 
 
 
