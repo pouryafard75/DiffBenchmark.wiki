@@ -1,6 +1,8 @@
 We offer 3 different ways to do the comparison: 
 
-### With GitHub URL
+### With all information fetched directly from GitHub
+To use the following API, please provide a valid OAuth token in the github-oauth.properties file. You can generate an OAuth token in GitHub Settings -> Developer settings -> Personal access tokens.
+
 Execute [CompareWithGitHubAPI.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/gui/CompareWithGitHubAPI.java)
 ```java
 String url;
@@ -22,7 +24,7 @@ try {
 }
 benchmarkWebDiff.run();
 ```
-### With a locally cloned repository
+### With a locally cloned git repository
 Execute [CompareWithLocallyClonedRepository.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/gui/CompareWithLocallyClonedRepository.java)
 ```java
 String url = "https://github.com/JetBrains/intellij-community/commit/7ed3f273ab0caf0337c22f0b721d51829bb0c877";
