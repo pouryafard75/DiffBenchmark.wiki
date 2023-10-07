@@ -23,7 +23,7 @@ Run [MetricsToCSV.java](https://github.com/pouryafard75/DiffBenchmark/blob/maste
 
 
 ## Predefined Configurations
-We also introduced some pre-defined configurations to run the benchmark.
+We also introduced the following pre-defined configurations to run the benchmark:
 
 - **_refOracle_** : Corresponds to the Refactoring Dataset with 3.0 compatible tools.
 
