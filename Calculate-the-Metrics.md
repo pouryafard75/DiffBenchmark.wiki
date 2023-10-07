@@ -1,0 +1,29 @@
+In order to calculate the metrics, its essential to make a universal diff output first. We call this format, HumanReadableDiff.
+
+Thus, we divide the process into two stages:
+
+- Generating the HumanReadableDiff (HRD) for every tool
+
+- Calculating the metrics based on the generated HRD
+
+## HumanReadableDiff Generation
+
+We support two different HRD generators.
+
+[**HRDGen3**](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/oracle/generators/diff/HRDGen3.java) which works only for 3.0 compatible tools and contains all the necessary mappings at sub-expression level + program element level
+
+[**HRDGen2**](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/oracle/generators/diff/HRDGen2.java) which is compatible with all tools (3.0 and 2.1 compatible) but only contains mappings at statement-level + program element level
+
+After setting up your configuration to generate the tools output, you can [MakeToolsOutput.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/oracle/MakeToolsOutput.java) to generate the HRD format.
+
+Please check how to set your **Configuration** properly here: 
+
+## Metric Calculation
+
+
+
+  
+
+
+
+
