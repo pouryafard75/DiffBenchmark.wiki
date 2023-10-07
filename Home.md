@@ -1,3 +1,3 @@
 Welcome to the DiffBenchmark wiki!
 
-Please find all the Pages in here ➡️.
+Please check the pages in the right-hand-side of this panel
