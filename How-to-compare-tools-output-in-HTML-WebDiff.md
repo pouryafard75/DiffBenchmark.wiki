@@ -22,7 +22,7 @@ try {
 }
 benchmarkWebDiff.run();
 ```
-### With Two Cloned Repositories
+### With a locally cloned repository
 Execute [CompareWithLocallyClonedRepository.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/gui/CompareWithLocallyClonedRepository.java)
 ```java
 String url = "https://github.com/JetBrains/intellij-community/commit/7ed3f273ab0caf0337c22f0b721d51829bb0c877";
