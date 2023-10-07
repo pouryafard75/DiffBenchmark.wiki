@@ -20,9 +20,20 @@ Please check how to set your **Configuration** properly here:
 
 ## Metric Calculation
 
+Run [MetricsToCSV.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/metrics/MetricsToCSV.java) to calculate the metrics based on the generated HumanReadableDiffs and write the output into a CSV file.
 
 
-  
+
+## Predefined Configurations
+We also introduced some pre-defined configurations to run the benchmark.
+
+- **_refOracle_** : Corresponds to the Refactoring Dataset with 3.0 compatible tools.
+
+- **_refOracleTwoPointOne_** : Corresponds to the Refactoring Dataset with all the tools.
+
+- **_defects4j_** : Corresponds to the Defects4J dataset with 3.0 compatible tools.
+
+- **_defects4jTwoPointOne_** : Corresponds to the Defects4J dataset with all the tools.
 
 
 
