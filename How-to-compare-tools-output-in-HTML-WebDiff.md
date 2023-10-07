@@ -1,7 +1,7 @@
 We offer 3 different ways to do the comparison: 
 
 ### With all information fetched directly from GitHub
-To use the following API, please provide a valid OAuth token in the github-oauth.properties file. You can generate an OAuth token in GitHub Settings -> Developer settings -> Personal access tokens.
+To use the following API, please provide a valid OAuth token in the `github-oauth.properties` file. You can generate an OAuth token in GitHub `Settings` -> `Developer settings` -> `Personal access tokens`.
 
 Execute [CompareWithGitHubAPI.java](https://github.com/pouryafard75/DiffBenchmark/blob/master/src/main/java/benchmark/gui/CompareWithGitHubAPI.java)
 ```java
