@@ -1,6 +1,6 @@
 ## Oracle
 
-We have generated the Oracle for two datasets. 
+We have generated the Oracle for the following two datasets:
 
 | Dataset | # cases | InfoFile | Mappings Oracle 3.0 compatible | Mappings Oracle 2.1 compatible |
 |-----------------|-----------------|-----------------|-----------------|-----------------|
