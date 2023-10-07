@@ -16,4 +16,4 @@ At the moment, we support the following tools:
 | Trivial Diff (Matches the identical program elements recursively) | 3.0 | [TRV](https://github.com/pouryafard75/DiffBenchmark/blob/5c5856d9a67b89fa43a207996271349c2fb70b79/src/main/java/benchmark/oracle/generators/tools/models/ASTDiffTool.java#L45) |
 | Perfect Diff (which is the output of our manual validation and comes from the json files) | 3.0 | [GOD](https://github.com/pouryafard75/DiffBenchmark/blob/5c5856d9a67b89fa43a207996271349c2fb70b79/src/main/java/benchmark/oracle/generators/tools/models/ASTDiffTool.java#L7) |
 
-Worth mentioning that, we have introduced the Trivial Diff and Perfect Diff to facilitate the benchmark. 
+Worth mentioning, we have introduced the Trivial Diff and Perfect Diff to facilitate the benchmark process.
