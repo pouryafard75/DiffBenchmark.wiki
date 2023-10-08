@@ -8,5 +8,5 @@ Please check the  [ConfigurationFactory.java](https://github.com/pouryafard75/Di
 
 - ```REFACTORING_MAPPINGS_DIR``` = PATH_TO_YOUR_REFACTORING_MINER_LOCAL_CLONE + _"/src/test/resources/astDiff/commits/"_
 
-- ```DEFECTS4J_MAPPING_DIR``` = PATH_TO_YOUR_REFACTORING_MINER_LOCAL_CLONE + _"src/test/resources/astDiff/defects4j"_
+- ```DEFECTS4J_MAPPING_DIR``` = PATH_TO_YOUR_REFACTORING_MINER_LOCAL_CLONE + _"src/test/resources/astDiff/defects4j/"_
 
